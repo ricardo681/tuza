@@ -1,0 +1,16 @@
+/* TUZA base element styles — light-touch defaults for kit pages & cards. */
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--body-leading);
+  color: var(--text-on-light);
+  margin: 0;
+}
+
+.tuza-display {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  line-height: var(--display-leading);
+  letter-spacing: var(--display-tracking);
+  text-transform: uppercase;
+}

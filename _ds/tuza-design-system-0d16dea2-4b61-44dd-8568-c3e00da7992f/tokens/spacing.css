@@ -1,0 +1,28 @@
+/* TUZA spacing, radius, borders & motion tokens. */
+:root {
+  /* spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* radii — TUZA is rounded but never bubbly */
+  --radius-sm: 6px;          /* small chips, form fields */
+  --radius-md: 12px;         /* cards, value chips */
+  --radius-lg: 20px;         /* large cards, panels */
+  --radius-pill: 999px;      /* pill buttons, sticks */
+
+  /* borders — flat 1px outlines, no shadows */
+  --border-outline: 1px solid; /* @kind other */
+
+  /* motion — quick, matter-of-fact; no bounces */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.3, 1); /* @kind other */
+  --duration-fast: 120ms; /* @kind other */
+  --duration-base: 200ms; /* @kind other */
+}

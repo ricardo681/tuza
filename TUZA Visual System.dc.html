@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/tokens/fonts.css" />
+  <link rel="stylesheet" href="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/tokens/colors.css" />
+  <link rel="stylesheet" href="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/tokens/typography.css" />
+  <link rel="stylesheet" href="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/tokens/spacing.css" />
+  <link rel="stylesheet" href="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/tokens/base.css" />
+  <link rel="stylesheet" href="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/styles.css" />
+  <script src="_ds/tuza-design-system-0d16dea2-4b61-44dd-8568-c3e00da7992f/_ds_bundle.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #000; }
+    ::selection { background: #fe223b; color: #e0d0c6; }
+    a { color: inherit; }
+  </style>
+</helmet>
+
+<!-- ══ NAV ══ -->
+<header style="position: sticky; top: 0; z-index: 100; background: rgba(0,0,0,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(224,208,198,0.1);">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 0 48px; height: 60px; display: flex; align-items: center; justify-content: space-between;">
+    <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 26px;" />
+    <nav style="display: flex; gap: 6px;">
+      <a href="#fundamentos" style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #f9f98a; padding: 6px 14px; border-radius: 999px; border: 1px solid #f9f98a; text-decoration: none; text-transform: uppercase; white-space: nowrap;">Fundamentos</a>
+      <a href="#web" style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #fe223b; padding: 6px 14px; border-radius: 999px; border: 1px solid #fe223b; text-decoration: none; text-transform: uppercase;">Web</a>
+      <a href="#social" style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #006f55; padding: 6px 14px; border-radius: 999px; border: 1px solid #006f55; text-decoration: none; text-transform: uppercase;">Social</a>
+      <a href="#slides" style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #e0d0c6; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(224,208,198,0.4); text-decoration: none; text-transform: uppercase;">Slides</a>
+      <a href="#pecas" style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #e0d0c6; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(224,208,198,0.4); text-decoration: none; text-transform: uppercase;">Peças</a>
+      <a href="#imagens" style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #491684; background: #f9f98a; padding: 6px 16px; border-radius: 999px; text-decoration: none; text-transform: uppercase;">10 Imagens</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section style="background: #000; min-height: 100vh; position: relative; overflow: hidden; display: flex; align-items: center;">
+  <!-- Giant cropped "tz." letterform motif -->
+  <div style="position: absolute; right: -80px; top: 50%; transform: translateY(-48%); pointer-events: none; line-height: 0.85; user-select: none;">
+    <span style="font-family: var(--font-display); font-weight: 700; font-size: 560px; color: rgba(224,208,198,0.055); text-transform: uppercase; letter-spacing: -0.04em; display: block;">tz.</span>
+  </div>
+  <!-- Stick/pill accents -->
+  <div style="position: absolute; bottom: 100px; right: 260px; width: 200px; height: 18px; background: #fe223b; border-radius: 999px; transform: rotate(-11deg); pointer-events: none;"></div>
+  <div style="position: absolute; bottom: 140px; right: 160px; width: 130px; height: 13px; background: #f9f98a; border-radius: 999px; transform: rotate(-11deg); pointer-events: none;"></div>
+  <div style="position: absolute; bottom: 72px; right: 340px; width: 80px; height: 9px; background: #491684; border-radius: 999px; transform: rotate(-11deg); pointer-events: none;"></div>
+
+  <div style="max-width: 1280px; width: 100%; padding: 0 48px; position: relative; z-index: 1;">
+    <p style="font-family: var(--font-body); font-size: 12px; color: #fe223b; letter-spacing: 0.28em; text-transform: uppercase; margin-bottom: 36px;">#ENROLAQUEDESENROLA · Sistema Visual · 2026</p>
+    <h1 style="font-family: var(--font-display); font-weight: 700; font-size: clamp(72px, 11vw, 148px); line-height: 0.93; color: #e0d0c6; text-transform: uppercase; letter-spacing: 0.01em; margin-bottom: 28px;">
+      SISTEMA<br />VISUAL.
+    </h1>
+    <p style="font-family: var(--font-accent); font-size: 20px; font-weight: 400; color: rgba(224,208,198,0.5); line-height: 1.5; max-width: 420px; margin-bottom: 52px;">
+      Enrola que Desenrola.<br />Web · Social · Slides · Peças digitais.
+    </p>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+      <a href="#fundamentos" style="display: inline-block; font-family: var(--font-display); font-weight: 700; font-size: 15px; color: #491684; background: #f9f98a; padding: 14px 32px; border-radius: 999px; text-decoration: none; text-transform: uppercase; letter-spacing: 0.01em;">Ver sistema</a>
+      <a href="#imagens" style="display: inline-block; font-family: var(--font-display); font-weight: 700; font-size: 15px; color: #fe223b; border: 1px solid #fe223b; padding: 13px 32px; border-radius: 999px; text-decoration: none; text-transform: uppercase; letter-spacing: 0.01em;">10 imagens</a>
+    </div>
+  </div>
+
+  <!-- Sticker top-right -->
+  <img src="assets/stickers/sticker-oval-yellow.svg" alt="" style="position: absolute; top: 52px; right: 80px; width: 96px; transform: rotate(14deg); pointer-events: none;" />
+
+  <div style="position: absolute; bottom: 28px; left: 48px; right: 48px; display: flex; justify-content: space-between;">
+    <span style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.2); letter-spacing: 0.2em; text-transform: uppercase;">tuza.com</span>
+    <span style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.2); letter-spacing: 0.2em; text-transform: uppercase;">V1 · 2026</span>
+  </div>
+</section>
+
+<!-- ══ 01 FUNDAMENTOS ══ -->
+<section id="fundamentos" style="background: #e0d0c6; padding: 120px 48px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <!-- Label -->
+    <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 96px;">
+      <span style="font-family: var(--font-body); font-size: 12px; font-weight: 700; color: #fe223b; letter-spacing: 0.1em;">01</span>
+      <div style="flex: 1; height: 1px; background: rgba(0,0,0,0.15);"></div>
+      <span style="font-family: var(--font-body); font-size: 12px; color: rgba(0,0,0,0.4); letter-spacing: 0.25em; text-transform: uppercase;">Fundamentos Visuais</span>
+    </div>
+
+    <!-- PALETA -->
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #000; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">PALETA</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(0,0,0,0.5); margin-bottom: 40px;">de cores.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; margin-bottom: 24px;">
+      <!-- Preto -->
+      <div style="border-radius: 16px; overflow: hidden;">
+        <div style="height: 120px; background: #000;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.06);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Preto</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#000000</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">Superfície dark</p>
+        </div>
+      </div>
+      <!-- Nude -->
+      <div style="border-radius: 16px; overflow: hidden; outline: 1px solid rgba(0,0,0,0.15);">
+        <div style="height: 120px; background: #e0d0c6;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.04);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Nude</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#E0D0C6</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">Superfície light</p>
+        </div>
+      </div>
+      <!-- Vermelho -->
+      <div style="border-radius: 16px; overflow: hidden;">
+        <div style="height: 120px; background: #fe223b;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.06);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Vermelho</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#FE223B</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">Poster · Energia</p>
+        </div>
+      </div>
+      <!-- Roxo -->
+      <div style="border-radius: 16px; overflow: hidden;">
+        <div style="height: 120px; background: #491684;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.06);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Roxo</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#491684</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">CTA principal</p>
+        </div>
+      </div>
+      <!-- Amarelo -->
+      <div style="border-radius: 16px; overflow: hidden;">
+        <div style="height: 120px; background: #f9f98a;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.06);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Amarelo</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#F9F98A</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">Label CTA · Acento</p>
+        </div>
+      </div>
+      <!-- Verde -->
+      <div style="border-radius: 16px; overflow: hidden;">
+        <div style="height: 120px; background: #006f55;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.06);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Verde</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#006F55</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">Poster · Natureza</p>
+        </div>
+      </div>
+      <!-- Branco -->
+      <div style="border-radius: 16px; overflow: hidden; outline: 1px solid rgba(0,0,0,0.12);">
+        <div style="height: 120px; background: #fff;"></div>
+        <div style="padding: 16px; background: rgba(0,0,0,0.04);">
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #000; text-transform: uppercase; margin-bottom: 3px;">Branco</p>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.5); margin-bottom: 2px;">#FFFFFF</p>
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.4);">Texto em dark</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pairings -->
+    <div style="padding: 24px 28px; background: rgba(0,0,0,0.06); border-radius: 14px; display: flex; align-items: center; gap: 24px; margin-bottom: 100px; flex-wrap: wrap;">
+      <span style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.4); letter-spacing: 0.2em; text-transform: uppercase; white-space: nowrap;">Combos</span>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: 0; border-radius: 999px; overflow: hidden; height: 28px;">
+          <span style="background: #491684; color: #f9f98a; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Roxo</span>
+          <span style="background: #f9f98a; color: #491684; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Amarelo</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0; border-radius: 999px; overflow: hidden; height: 28px;">
+          <span style="background: #491684; color: #fe223b; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Roxo</span>
+          <span style="background: #fe223b; color: #491684; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Vermelho</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0; border-radius: 999px; overflow: hidden; height: 28px;">
+          <span style="background: #fe223b; color: #e0d0c6; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Vermelho</span>
+          <span style="background: #e0d0c6; color: #fe223b; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Nude</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0; border-radius: 999px; overflow: hidden; height: 28px;">
+          <span style="background: #f9f98a; color: #006f55; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Amarelo</span>
+          <span style="background: #006f55; color: #f9f98a; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Verde</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0; border-radius: 999px; overflow: hidden; height: 28px;">
+          <span style="background: #000; color: #e0d0c6; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Preto</span>
+          <span style="background: #e0d0c6; color: #000; font-family: var(--font-display); font-weight: 700; font-size: 11px; padding: 0 12px; height: 100%; display: flex; align-items: center; text-transform: uppercase;">Nude</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIPOGRAFIA -->
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #000; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">TIPOGRAFIA</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(0,0,0,0.5); margin-bottom: 40px;">do sistema.</p>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 32px;">
+      <!-- Big Shoulders Display -->
+      <div style="background: #000; border-radius: 20px; padding: 44px; overflow: hidden; position: relative;">
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.35); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 40px;">Display — Big Shoulders</p>
+        <div style="display: flex; flex-direction: column; gap: 24px;">
+          <div>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 64px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; letter-spacing: 0.01em;">HERO.</p>
+            <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 6px;">700 · 64px · lh 0.93</p>
+          </div>
+          <div>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 40px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; letter-spacing: 0.01em;">SEÇÃO.</p>
+            <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 6px;">700 · 40px</p>
+          </div>
+          <div>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.96; color: #e0d0c6; text-transform: uppercase; letter-spacing: 0.01em;">CARD TITLE.</p>
+            <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 6px;">700 · 26px</p>
+          </div>
+          <div>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 1; color: #e0d0c6; text-transform: uppercase; letter-spacing: 0.01em;">LABEL CHIP.</p>
+            <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 6px;">700 · 18px</p>
+          </div>
+        </div>
+        <!-- Cropped letter motif inside card -->
+        <div style="position: absolute; right: -20px; bottom: -40px; pointer-events: none; overflow: hidden; line-height: 0.85;">
+          <span style="font-family: var(--font-display); font-weight: 700; font-size: 200px; color: rgba(224,208,198,0.04); text-transform: uppercase;">t.</span>
+        </div>
+      </div>
+
+      <!-- Poppins + Padrão dois tempos -->
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div style="background: #000; border-radius: 20px; padding: 40px; flex: 1;">
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.35); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 32px;">Texto — Poppins</p>
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div>
+              <p style="font-family: var(--font-accent); font-weight: 400; font-size: 20px; color: #e0d0c6; line-height: 1.45;">Enrola que Desenrola.</p>
+              <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 4px;">Accent 400 · 20px</p>
+            </div>
+            <div>
+              <p style="font-family: var(--font-body); font-size: 16px; color: rgba(224,208,198,0.7); line-height: 1.55;">Texto corrido, descrições, conteúdo de slides e UI em geral.</p>
+              <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 4px;">Body 400 · 16px · lh 1.55</p>
+            </div>
+            <div>
+              <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; text-transform: uppercase;">#ENROLAQUEDESENROLA</p>
+              <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.3); margin-top: 4px;">Caption 12px · tracked</p>
+            </div>
+          </div>
+        </div>
+        <!-- Dois tempos / two-beat -->
+        <div style="background: #491684; border-radius: 20px; padding: 36px; position: relative; overflow: hidden;">
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(249,249,138,0.5); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 20px;">Padrão dois tempos</p>
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 32px; line-height: 0.95; color: #e0d0c6; text-transform: uppercase; margin-bottom: 12px;">A MELHOR PARTE NUNCA FOI A BRISA.</p>
+          <p style="font-family: var(--font-accent); font-size: 16px; color: rgba(224,208,198,0.6); line-height: 1.4;">Sempre foi <strong style="color: #e0d0c6;">a conversa.</strong></p>
+          <div style="position: absolute; right: -20px; bottom: -30px; pointer-events: none; line-height: 0.85; overflow: hidden;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 160px; color: rgba(254,34,59,0.2); text-transform: uppercase;">u</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botões -->
+    <div style="padding: 32px 36px; background: #000; border-radius: 20px; margin-bottom: 100px;">
+      <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.35); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 24px;">Botões — Pills e CTA</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+        <x-import component-from-global-scope="TUZADesignSystem_0d16de.Button" hint-size="auto,44px">Comprar agora</x-import>
+        <x-import component-from-global-scope="TUZADesignSystem_0d16de.PillButton" color="yellow" hint-size="auto,36px">Produtos</x-import>
+        <x-import component-from-global-scope="TUZADesignSystem_0d16de.PillButton" color="red" hint-size="auto,36px">Manifesto</x-import>
+        <x-import component-from-global-scope="TUZADesignSystem_0d16de.PillButton" color="green" hint-size="auto,36px">Quero vender</x-import>
+      </div>
+    </div>
+
+    <!-- MOTIVOS GRÁFICOS -->
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #000; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">MOTIVOS</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(0,0,0,0.5); margin-bottom: 40px;">gráficos.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+      <!-- Letterform crop -->
+      <div style="border-radius: 20px; overflow: hidden; background: #fe223b; aspect-ratio: 1; position: relative;">
+        <div style="position: absolute; right: -40px; top: -20px; line-height: 0.85; overflow: hidden;">
+          <span style="font-family: var(--font-display); font-weight: 700; font-size: 280px; color: rgba(224,208,198,0.25); text-transform: uppercase; display: block;">tu</span>
+        </div>
+        <div style="position: absolute; bottom: 20px; left: 24px; z-index: 1;">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.6); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 4px;">Letterform crop</p>
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 15px; color: #e0d0c6; text-transform: uppercase;">Letras sangradas.</p>
+        </div>
+      </div>
+
+      <!-- Z-pattern -->
+      <div style="border-radius: 20px; overflow: hidden; background: #000; aspect-ratio: 1; position: relative;">
+        <div style="position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(5, 1fr); gap: 2px; padding: 20px;">
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+          <div style="background: rgba(224,208,198,0.15); border-radius: 3px; transform: rotate(-10deg);"></div>
+        </div>
+        <div style="position: absolute; bottom: 20px; left: 24px;">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.5); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 4px;">Z-slash pattern</p>
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 15px; color: #e0d0c6; text-transform: uppercase;">Grade de cortes.</p>
+        </div>
+      </div>
+
+      <!-- Stick/pill shapes -->
+      <div style="border-radius: 20px; background: #f9f98a; aspect-ratio: 1; position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px;">
+          <div style="width: 80%; height: 14px; background: #000; border-radius: 999px; transform: rotate(-11deg);"></div>
+          <div style="width: 60%; height: 10px; background: #fe223b; border-radius: 999px; transform: rotate(-11deg);"></div>
+          <div style="width: 70%; height: 12px; background: #491684; border-radius: 999px; transform: rotate(-11deg);"></div>
+          <div style="width: 45%; height: 8px; background: #006f55; border-radius: 999px; transform: rotate(-11deg);"></div>
+          <div style="width: 55%; height: 10px; background: #000; border-radius: 999px; transform: rotate(-11deg); opacity: 0.3;"></div>
+        </div>
+        <div style="position: absolute; bottom: 20px; left: 24px;">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(0,0,0,0.45); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 4px;">Stick shapes</p>
+          <p style="font-family: var(--font-display); font-weight: 700; font-size: 15px; color: #000; text-transform: uppercase;">Pills diagonais.</p>
+        </div>
+      </div>
+
+      <!-- Stickers -->
+      <div style="border-radius: 20px; background: #006f55; aspect-ratio: 1; position: relative; padding: 20px; overflow: hidden;">
+        <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.5); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 12px; position: relative; z-index: 1;">Stickers</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; position: relative; z-index: 1;">
+          <img src="assets/stickers/sticker-oval-yellow.svg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: contain;" />
+          <img src="assets/stickers/sticker-starburst-purple-tz.svg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: contain;" />
+          <img src="assets/stickers/sticker-seal-enrola-green.svg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: contain;" />
+          <img src="assets/stickers/sticker-flag-wave-z.svg" alt="" style="width: 100%; aspect-ratio: 1; object-fit: contain;" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 02 WEB ══ -->
+<section id="web" style="background: #000; padding: 120px 48px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 96px;">
+      <span style="font-family: var(--font-body); font-size: 12px; font-weight: 700; color: #fe223b; letter-spacing: 0.1em;">02</span>
+      <div style="flex: 1; height: 1px; background: rgba(224,208,198,0.1);"></div>
+      <span style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.3); letter-spacing: 0.25em; text-transform: uppercase;">Estruturas Web</span>
+    </div>
+
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #e0d0c6; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">TEMPLATES</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(224,208,198,0.4); margin-bottom: 56px;">para web.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+
+      <!-- Web 1: Hero com foto -->
+      <div>
+        <div style="background: rgba(224,208,198,0.06); border-radius: 12px; padding: 12px 16px; margin-bottom: 12px; border: 1px solid rgba(224,208,198,0.08);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); letter-spacing: 0.2em; text-transform: uppercase;">Hero · 1440px · Dark</p>
+        </div>
+        <div style="border-radius: 14px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+          <div style="background: #111; padding: 10px 14px; display: flex; gap: 6px; align-items: center;">
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="flex: 1; height: 12px; background: rgba(224,208,198,0.07); border-radius: 4px; margin-left: 6px;"></div>
+          </div>
+          <!-- Hero miniature -->
+          <div style="position: relative; overflow: hidden; background: #111;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, #0a0604 0%, #1a100a 40%, #2a1810 70%, #181010 100%); opacity: 0.9;"></div>
+            <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.55);"></div>
+            <div style="position: relative; z-index: 1; padding: 24px 24px 28px;">
+              <!-- Nav -->
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;">
+                <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 14px;" />
+                <div style="display: flex; gap: 6px;">
+                  <div style="padding: 3px 9px; border: 1px solid #f9f98a; border-radius: 999px;">
+                    <span style="font-family: var(--font-display); font-weight: 700; font-size: 7px; color: #f9f98a; text-transform: uppercase;">Loja</span>
+                  </div>
+                  <div style="padding: 3px 9px; border: 1px solid #fe223b; border-radius: 999px;">
+                    <span style="font-family: var(--font-display); font-weight: 700; font-size: 7px; color: #fe223b; text-transform: uppercase;">Blog</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Headline -->
+              <p style="font-family: var(--font-display); font-weight: 700; font-size: 32px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 6px;">Enrola</p>
+              <p style="font-family: var(--font-accent); font-size: 11px; color: #fe223b; margin-bottom: 6px; font-weight: 400;">que Desenrola.</p>
+              <p style="font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 0.93; color: rgba(224,208,198,0.5); text-transform: uppercase; margin-bottom: 20px;">Desenrola.</p>
+              <div style="display: inline-block; padding: 7px 16px; background: #f9f98a; border-radius: 999px;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 9px; color: #491684; text-transform: uppercase;">Comprar agora</span>
+              </div>
+            </div>
+          </div>
+          <!-- Manifesto strip mini -->
+          <div style="background: #000; padding: 16px 24px; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 65%; height: 7px; background: rgba(224,208,198,0.3); border-radius: 2px;"></div>
+          </div>
+          <!-- Nude section mini -->
+          <div style="background: #e0d0c6; padding: 16px 24px;">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
+              <div style="height: 32px; background: rgba(0,0,0,0.08); border-radius: 8px;"></div>
+              <div style="height: 32px; background: rgba(0,0,0,0.08); border-radius: 8px;"></div>
+              <div style="height: 32px; background: rgba(0,0,0,0.08); border-radius: 8px;"></div>
+              <div style="height: 32px; background: rgba(0,0,0,0.08); border-radius: 8px;"></div>
+            </div>
+          </div>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; line-height: 1.6;">Foto + overlay escuro 55%. Display Poppins no hero, pill buttons trio cores. Sections alternando black/nude.</p>
+      </div>
+
+      <!-- Web 2: Manifesto -->
+      <div>
+        <div style="background: rgba(224,208,198,0.06); border-radius: 12px; padding: 12px 16px; margin-bottom: 12px; border: 1px solid rgba(224,208,198,0.08);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); letter-spacing: 0.2em; text-transform: uppercase;">Manifesto · Black · Full-bleed</p>
+        </div>
+        <div style="border-radius: 14px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+          <div style="background: #111; padding: 10px 14px; display: flex; gap: 6px; align-items: center;">
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="flex: 1; height: 12px; background: rgba(224,208,198,0.07); border-radius: 4px; margin-left: 6px;"></div>
+          </div>
+          <div style="background: #000; padding: 32px 28px; position: relative; overflow: hidden;">
+            <div style="position: absolute; right: -40px; top: -20px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 160px; color: rgba(224,208,198,0.05); text-transform: uppercase;">tz.</span>
+            </div>
+            <div style="position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center;">
+              <div>
+                <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 8px;">ACENDA UMA NOVA IDEIA.</p>
+                <!-- Yellow sticker -->
+                <img src="assets/stickers/sticker-oval-yellow.svg" alt="" style="width: 48px; margin-top: 8px;" />
+              </div>
+              <div>
+                <div style="width: 95%; height: 5px; background: rgba(224,208,198,0.25); border-radius: 2px; margin-bottom: 5px;"></div>
+                <div style="width: 85%; height: 5px; background: rgba(224,208,198,0.25); border-radius: 2px; margin-bottom: 5px;"></div>
+                <div style="width: 90%; height: 5px; background: rgba(224,208,198,0.25); border-radius: 2px; margin-bottom: 5px;"></div>
+                <div style="width: 80%; height: 5px; background: rgba(224,208,198,0.15); border-radius: 2px;"></div>
+              </div>
+            </div>
+          </div>
+          <div style="background: #491684; padding: 14px 28px; display: flex; gap: 8px; align-items: center;">
+            <div style="flex: 1; height: 6px; background: rgba(249,249,138,0.4); border-radius: 2px;"></div>
+            <div style="padding: 5px 14px; background: #f9f98a; border-radius: 999px;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 9px; color: #491684; text-transform: uppercase;">CTA</span>
+            </div>
+          </div>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; line-height: 1.6;">Fundo preto, display ALL CAPS à esquerda, body à direita. Letterform sangrado. CTA roxo + amarelo.</p>
+      </div>
+
+      <!-- Web 3: Loja nude -->
+      <div>
+        <div style="background: rgba(224,208,198,0.06); border-radius: 12px; padding: 12px 16px; margin-bottom: 12px; border: 1px solid rgba(224,208,198,0.08);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); letter-spacing: 0.2em; text-transform: uppercase;">Loja · Nude · Grid produtos</p>
+        </div>
+        <div style="border-radius: 14px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+          <div style="background: #111; padding: 10px 14px; display: flex; gap: 6px; align-items: center;">
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="width: 9px; height: 9px; border-radius: 50%; background: rgba(224,208,198,0.15);"></div>
+            <div style="flex: 1; height: 12px; background: rgba(224,208,198,0.07); border-radius: 4px; margin-left: 6px;"></div>
+          </div>
+          <div style="background: #e0d0c6; padding: 28px 24px;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 18px; color: #000; text-transform: uppercase; margin-bottom: 16px; line-height: 0.93;">DESENROLE SUA TUZA AGORA.</p>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 16px;">
+              <div style="background: #fff; border-radius: 10px; padding: 10px 8px;">
+                <div style="height: 40px; background: rgba(0,0,0,0.06); border-radius: 6px; margin-bottom: 8px;"></div>
+                <div style="height: 5px; background: rgba(0,0,0,0.3); border-radius: 2px; margin-bottom: 3px;"></div>
+                <div style="height: 4px; background: rgba(0,0,0,0.15); border-radius: 2px; width: 60%;"></div>
+              </div>
+              <div style="background: #fff; border-radius: 10px; padding: 10px 8px;">
+                <div style="height: 40px; background: rgba(0,0,0,0.06); border-radius: 6px; margin-bottom: 8px;"></div>
+                <div style="height: 5px; background: rgba(0,0,0,0.3); border-radius: 2px; margin-bottom: 3px;"></div>
+                <div style="height: 4px; background: rgba(0,0,0,0.15); border-radius: 2px; width: 60%;"></div>
+              </div>
+              <div style="background: #fff; border-radius: 10px; padding: 10px 8px;">
+                <div style="height: 40px; background: rgba(0,0,0,0.06); border-radius: 6px; margin-bottom: 8px;"></div>
+                <div style="height: 5px; background: rgba(0,0,0,0.3); border-radius: 2px; margin-bottom: 3px;"></div>
+                <div style="height: 4px; background: rgba(0,0,0,0.15); border-radius: 2px; width: 60%;"></div>
+              </div>
+              <div style="background: #fff; border-radius: 10px; padding: 10px 8px;">
+                <div style="height: 40px; background: rgba(0,0,0,0.06); border-radius: 6px; margin-bottom: 8px;"></div>
+                <div style="height: 5px; background: rgba(0,0,0,0.3); border-radius: 2px; margin-bottom: 3px;"></div>
+                <div style="height: 4px; background: rgba(0,0,0,0.15); border-radius: 2px; width: 60%;"></div>
+              </div>
+            </div>
+            <div style="display: flex; justify-content: center;">
+              <div style="padding: 8px 20px; background: #491684; border-radius: 999px;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 9px; color: #f9f98a; text-transform: uppercase;">Ver todos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; line-height: 1.6;">Fundo nude, cards brancos com 1px outline, grid 4 colunas. CTA roxo+amarelo centralizado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 03 SOCIAL ══ -->
+<section id="social" style="background: #e0d0c6; padding: 120px 48px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 96px;">
+      <span style="font-family: var(--font-body); font-size: 12px; font-weight: 700; color: #fe223b; letter-spacing: 0.1em;">03</span>
+      <div style="flex: 1; height: 1px; background: rgba(0,0,0,0.15);"></div>
+      <span style="font-family: var(--font-body); font-size: 12px; color: rgba(0,0,0,0.35); letter-spacing: 0.25em; text-transform: uppercase;">Redes Sociais</span>
+    </div>
+
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #000; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">SOCIAL</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(0,0,0,0.5); margin-bottom: 56px;">media.</p>
+
+    <!-- Stories 9:16 -->
+    <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.4); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 24px;">Stories / Reels — 1080 × 1920px</p>
+    <div style="display: flex; gap: 20px; margin-bottom: 72px; overflow-x: auto; padding-bottom: 4px;">
+
+      <!-- Story 1: Purple + red (NEM TUDO...) -->
+      <div style="flex-shrink: 0;">
+        <div style="width: 158px; height: 281px; border-radius: 16px; overflow: hidden; background: #491684; position: relative;">
+          <div style="position: absolute; right: -30px; top: -10px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 180px; color: rgba(254,34,59,0.5); text-transform: uppercase;">tu</span>
+          </div>
+          <div style="position: absolute; inset: 0; padding: 20px 18px; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1;">
+            <p style="font-family: var(--font-body); font-size: 7px; color: rgba(249,249,138,0.6); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px;">#ENROLAQUEDESENROLA</p>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">NEM TUDO QUE IMPORTA PRECISA SER EXPLICADO.</p>
+            <p style="font-family: var(--font-accent); font-size: 10px; color: rgba(224,208,198,0.65);">Às vezes... só precisa <strong style="color: #e0d0c6;">ser vivido.</strong></p>
+          </div>
+          <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="position: absolute; bottom: 14px; right: 14px; height: 10px; z-index: 2; opacity: 0.6;" />
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Roxo + vermelho</p>
+      </div>
+
+      <!-- Story 2: Red + nude (A MELHOR PARTE...) -->
+      <div style="flex-shrink: 0;">
+        <div style="width: 158px; height: 281px; border-radius: 16px; overflow: hidden; background: #fe223b; position: relative;">
+          <div style="position: absolute; right: -20px; top: -30px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 200px; color: rgba(224,208,198,0.2); text-transform: uppercase; letter-spacing: -0.05em;">u</span>
+          </div>
+          <div style="position: absolute; inset: 0; padding: 20px 18px; display: flex; flex-direction: column; justify-content: flex-end; z-index: 1;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 24px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 8px;">A MELHOR PARTE NUNCA FOI A BRISA.</p>
+            <p style="font-family: var(--font-accent); font-size: 11px; color: rgba(224,208,198,0.7);">Sempre foi <strong style="color: #e0d0c6;">a conversa.</strong></p>
+          </div>
+          <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="position: absolute; bottom: 14px; right: 14px; height: 10px; z-index: 2; opacity: 0.6;" />
+          <p style="position: absolute; bottom: 14px; left: 16px; font-family: var(--font-body); font-size: 7px; color: rgba(224,208,198,0.5); letter-spacing: 0.15em; text-transform: uppercase; z-index: 2;">#ENROLAQUEDESENROLA</p>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Vermelho + nude</p>
+      </div>
+
+      <!-- Story 3: Yellow + Green -->
+      <div style="flex-shrink: 0;">
+        <div style="width: 158px; height: 281px; border-radius: 16px; overflow: hidden; background: #006f55; position: relative;">
+          <div style="position: absolute; top: -20px; left: -20px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 180px; color: rgba(249,249,138,0.12); text-transform: uppercase;">t.</span>
+          </div>
+          <div style="position: absolute; inset: 0; padding: 20px 18px; z-index: 1;">
+            <p style="font-family: var(--font-body); font-size: 7px; color: rgba(249,249,138,0.6); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 12px;">TUZA. · SEDAS</p>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #f9f98a; text-transform: uppercase; margin-bottom: 8px;">ENROLE UMA NOVA IDEIA.</p>
+            <!-- Yellow sticker -->
+            <img src="assets/stickers/sticker-oval-yellow.svg" alt="" style="width: 52px; margin-top: 8px;" />
+          </div>
+          <div style="position: absolute; bottom: 18px; left: 18px; right: 18px; z-index: 2;">
+            <div style="display: inline-block; padding: 7px 16px; background: #f9f98a; border-radius: 999px;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 9px; color: #006f55; text-transform: uppercase;">Ver produto</span>
+            </div>
+          </div>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Verde + amarelo</p>
+      </div>
+
+      <!-- Story 4: Black + nude -->
+      <div style="flex-shrink: 0;">
+        <div style="width: 158px; height: 281px; border-radius: 16px; overflow: hidden; background: #000; position: relative;">
+          <!-- Dark photo simulation -->
+          <div style="position: absolute; inset: 0; background: linear-gradient(160deg, #0a0604 0%, #1a0e08 50%, #120a06 100%);"></div>
+          <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.5);"></div>
+          <div style="position: absolute; inset: 0; padding: 20px 18px; z-index: 2; display: flex; flex-direction: column; justify-content: flex-end;">
+            <p style="font-family: var(--font-body); font-size: 7px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px;">2026 · Liberdade</p>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 14px;">DESAFIE O ÓBVIO.</p>
+            <div style="display: inline-block; width: fit-content; padding: 6px 14px; border: 1px solid rgba(224,208,198,0.5); border-radius: 999px;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 8px; color: #e0d0c6; text-transform: uppercase;">Junte-se à tribo</span>
+            </div>
+          </div>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Dark · foto</p>
+      </div>
+    </div>
+
+    <!-- Feed 1:1 -->
+    <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.4); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 24px;">Feed / Carrossel — 1080 × 1080px</p>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+
+      <!-- Feed 1: Purple/red -->
+      <div>
+        <div style="width: 218px; height: 218px; border-radius: 14px; overflow: hidden; background: #491684; position: relative;">
+          <div style="position: absolute; right: -20px; bottom: -30px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 200px; color: rgba(254,34,59,0.4); text-transform: uppercase;">u</span>
+          </div>
+          <div style="position: absolute; inset: 0; padding: 20px; z-index: 1;">
+            <p style="font-family: var(--font-body); font-size: 8px; color: rgba(249,249,138,0.55); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 12px;">#ENROLAQUEDESENROLA</p>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase;">NEM TUDO QUE IMPORTA PRECISA SER EXPLICADO.</p>
+          </div>
+          <div style="position: absolute; bottom: 16px; left: 20px; right: 20px; z-index: 2; display: flex; justify-content: space-between; align-items: center;">
+            <p style="font-family: var(--font-accent); font-size: 9px; color: rgba(224,208,198,0.6);">Às vezes... só precisa <strong style="color: #e0d0c6;">ser vivido.</strong></p>
+            <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 9px; opacity: 0.5;" />
+          </div>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Roxo · dois tempos</p>
+      </div>
+
+      <!-- Feed 2: Red -->
+      <div>
+        <div style="width: 218px; height: 218px; border-radius: 14px; overflow: hidden; background: #fe223b; position: relative;">
+          <div style="position: absolute; right: -10px; top: -20px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 180px; color: rgba(224,208,198,0.2); text-transform: uppercase; letter-spacing: -0.05em;">u</span>
+          </div>
+          <div style="position: absolute; inset: 0; padding: 20px; z-index: 1; display: flex; flex-direction: column; justify-content: flex-end;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 6px;">A MELHOR PARTE NUNCA FOI A BRISA.</p>
+            <p style="font-family: var(--font-accent); font-size: 10px; color: rgba(224,208,198,0.7);">Sempre foi <strong style="color: #e0d0c6;">a conversa.</strong></p>
+          </div>
+          <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="position: absolute; top: 16px; right: 16px; height: 10px; z-index: 2; opacity: 0.55;" />
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Vermelho · manifesto</p>
+      </div>
+
+      <!-- Feed 3: Yellow + green -->
+      <div>
+        <div style="width: 218px; height: 218px; border-radius: 14px; overflow: hidden; background: #f9f98a; position: relative;">
+          <div style="position: absolute; right: -15px; bottom: -20px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 180px; color: rgba(0,111,85,0.15); text-transform: uppercase;">z.</span>
+          </div>
+          <div style="position: absolute; inset: 0; padding: 20px; z-index: 1;">
+            <p style="font-family: var(--font-body); font-size: 8px; color: rgba(0,0,0,0.4); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 12px;">TUZA. · PRODUTO</p>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 0.93; color: #000; text-transform: uppercase; margin-bottom: 12px;">DESENROLE SUA TUZA.</p>
+            <div style="display: inline-block; padding: 7px 16px; background: #006f55; border-radius: 999px;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 10px; color: #f9f98a; text-transform: uppercase;">Comprar</span>
+            </div>
+          </div>
+          <img src="assets/logos/tuza-wordmark-black.png" alt="tuza." style="position: absolute; bottom: 16px; right: 16px; height: 10px; z-index: 2; opacity: 0.4;" />
+        </div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.45); margin-top: 10px; text-align: center;">Amarelo · produto</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 04 SLIDES ══ -->
+<section id="slides" style="background: #000; padding: 120px 48px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 96px;">
+      <span style="font-family: var(--font-body); font-size: 12px; font-weight: 700; color: #fe223b; letter-spacing: 0.1em;">04</span>
+      <div style="flex: 1; height: 1px; background: rgba(224,208,198,0.1);"></div>
+      <span style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.3); letter-spacing: 0.25em; text-transform: uppercase;">Slides · 1280 × 720px</span>
+    </div>
+
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #e0d0c6; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">SLIDES</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(224,208,198,0.4); margin-bottom: 56px;">e apresentações.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+
+      <!-- Slide 1: Title slide -->
+      <div>
+        <div style="aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #000; position: relative; border: 1px solid rgba(224,208,198,0.1);">
+          <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px; position: relative; z-index: 1;">
+            <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 36px; margin-bottom: 24px;" />
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 12px;">TÍTULO DA APRESENTAÇÃO.</p>
+            <p style="font-family: var(--font-accent); font-size: 12px; color: rgba(224,208,198,0.5);">Subtítulo · 2026</p>
+          </div>
+          <div style="position: absolute; right: -30px; bottom: -20px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 180px; color: rgba(224,208,198,0.04); text-transform: uppercase;">tz.</span>
+          </div>
+          <!-- Sticks decorativos -->
+          <div style="position: absolute; bottom: 24px; left: 32px; width: 80px; height: 8px; background: #fe223b; border-radius: 999px; transform: rotate(-11deg);"></div>
+          <div style="position: absolute; bottom: 36px; left: 48px; width: 50px; height: 5px; background: #f9f98a; border-radius: 999px; transform: rotate(-11deg);"></div>
+          <p style="position: absolute; bottom: 16px; right: 20px; font-family: var(--font-body); font-size: 8px; color: rgba(224,208,198,0.25); letter-spacing: 0.2em;">01</p>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; text-align: center;">Capa · Black</p>
+      </div>
+
+      <!-- Slide 2: Section slide (colored) -->
+      <div>
+        <div style="aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #491684; position: relative; border: 1px solid rgba(73,22,132,0.5);">
+          <div style="position: absolute; right: -40px; top: -20px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 220px; color: rgba(254,34,59,0.35); text-transform: uppercase;">tu</span>
+          </div>
+          <div style="position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 40px; z-index: 1;">
+            <p style="font-family: var(--font-body); font-size: 9px; color: rgba(249,249,138,0.5); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 12px;">SEÇÃO 02</p>
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 36px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase;">ACENDA UMA NOVA IDEIA.</p>
+          </div>
+          <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="position: absolute; bottom: 16px; right: 20px; height: 11px; opacity: 0.4; z-index: 2;" />
+          <p style="position: absolute; bottom: 16px; left: 20px; font-family: var(--font-body); font-size: 8px; color: rgba(224,208,198,0.25); letter-spacing: 0.2em;">02</p>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; text-align: center;">Seção · Roxo</p>
+      </div>
+
+      <!-- Slide 3: Content slide (nude) -->
+      <div>
+        <div style="aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #e0d0c6; position: relative; border: 1px solid rgba(0,0,0,0.1);">
+          <div style="position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1.5fr; z-index: 1;">
+            <div style="padding: 32px 28px; border-right: 1px solid rgba(0,0,0,0.1); display: flex; flex-direction: column; justify-content: center;">
+              <p style="font-family: var(--font-body); font-size: 8px; color: rgba(0,0,0,0.35); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px;">O QUE VAMOS VER</p>
+              <p style="font-family: var(--font-display); font-weight: 700; font-size: 20px; line-height: 0.93; color: #000; text-transform: uppercase; margin-bottom: 16px;">CONTEÚDO DA SESSÃO.</p>
+              <div style="display: flex; gap: 6px; margin-top: 8px;">
+                <div style="width: 30px; height: 6px; background: #fe223b; border-radius: 999px; transform: rotate(-11deg);"></div>
+                <div style="width: 20px; height: 4px; background: #491684; border-radius: 999px; transform: rotate(-11deg);"></div>
+              </div>
+            </div>
+            <div style="padding: 28px 24px; display: flex; flex-direction: column; justify-content: center; gap: 10px;">
+              <div style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #fe223b; text-transform: uppercase; flex-shrink: 0; margin-top: -2px;">t.</span>
+                <div style="flex: 1; height: 6px; background: rgba(0,0,0,0.25); border-radius: 2px; margin-top: 4px;"></div>
+              </div>
+              <div style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #fe223b; text-transform: uppercase; flex-shrink: 0; margin-top: -2px;">t.</span>
+                <div style="flex: 1; height: 6px; background: rgba(0,0,0,0.25); border-radius: 2px; margin-top: 4px;"></div>
+              </div>
+              <div style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #fe223b; text-transform: uppercase; flex-shrink: 0; margin-top: -2px;">t.</span>
+                <div style="flex: 1; height: 6px; background: rgba(0,0,0,0.25); border-radius: 2px; margin-top: 4px;"></div>
+              </div>
+              <div style="display: flex; gap: 10px; align-items: flex-start;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 13px; color: #fe223b; text-transform: uppercase; flex-shrink: 0; margin-top: -2px;">t.</span>
+                <div style="flex: 1; height: 6px; background: rgba(0,0,0,0.15); border-radius: 2px; margin-top: 4px;"></div>
+              </div>
+            </div>
+          </div>
+          <img src="assets/logos/tuza-wordmark-black.png" alt="tuza." style="position: absolute; bottom: 14px; right: 18px; height: 9px; z-index: 3; opacity: 0.3;" />
+          <p style="position: absolute; bottom: 14px; left: 18px; font-family: var(--font-body); font-size: 8px; color: rgba(0,0,0,0.25); letter-spacing: 0.2em; z-index: 3;">03</p>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; text-align: center;">Conteúdo · Nude · t. bullets</p>
+      </div>
+
+      <!-- Slide 4: Statement (red) -->
+      <div>
+        <div style="aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #fe223b; position: relative; border: 1px solid rgba(254,34,59,0.3);">
+          <div style="position: absolute; right: -20px; bottom: -30px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 200px; color: rgba(224,208,198,0.18); text-transform: uppercase; letter-spacing: -0.05em;">u</span>
+          </div>
+          <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px; z-index: 1;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 38px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 14px;">DESAFIE O ÓBVIO. ACENDA A FAÍSCA.</p>
+            <p style="font-family: var(--font-accent); font-size: 14px; color: rgba(224,208,198,0.7);">Liberdade, autenticidade e comunidade em cada experiência.</p>
+          </div>
+          <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="position: absolute; bottom: 16px; right: 20px; height: 11px; opacity: 0.5; z-index: 2;" />
+          <p style="position: absolute; bottom: 16px; left: 20px; font-family: var(--font-body); font-size: 8px; color: rgba(224,208,198,0.3); letter-spacing: 0.2em;">04</p>
+        </div>
+        <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.4); margin-top: 12px; text-align: center;">Statement · Vermelho</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 05 PEÇAS DIGITAIS ══ -->
+<section id="pecas" style="background: #e0d0c6; padding: 120px 48px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 96px;">
+      <span style="font-family: var(--font-body); font-size: 12px; font-weight: 700; color: #fe223b; letter-spacing: 0.1em;">05</span>
+      <div style="flex: 1; height: 1px; background: rgba(0,0,0,0.15);"></div>
+      <span style="font-family: var(--font-body); font-size: 12px; color: rgba(0,0,0,0.35); letter-spacing: 0.25em; text-transform: uppercase;">Peças Digitais</span>
+    </div>
+
+    <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #000; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">PEÇAS</h2>
+    <p style="font-family: var(--font-body); font-size: 16px; color: rgba(0,0,0,0.5); margin-bottom: 56px;">digitais.</p>
+
+    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 32px; align-items: start;">
+
+      <!-- Email newsletter -->
+      <div>
+        <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.4); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 20px;">Email / Newsletter — 600px</p>
+        <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(0,0,0,0.12);">
+          <!-- Email chrome -->
+          <div style="background: #f0ebe6; padding: 10px 16px; display: flex; gap: 8px; align-items: center;">
+            <div style="width: 28px; height: 5px; background: rgba(0,0,0,0.15); border-radius: 2px;"></div>
+            <div style="flex: 1; height: 5px; background: rgba(0,0,0,0.08); border-radius: 2px;"></div>
+          </div>
+          <!-- Email header -->
+          <div style="background: #000; padding: 28px 32px; position: relative; overflow: hidden;">
+            <div style="position: absolute; right: -30px; top: -10px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 120px; color: rgba(224,208,198,0.06); text-transform: uppercase;">tz.</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1;">
+              <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 22px;" />
+              <p style="font-family: var(--font-body); font-size: 11px; color: rgba(224,208,198,0.35); letter-spacing: 0.15em; text-transform: uppercase;">Newsletter · 2026</p>
+            </div>
+          </div>
+          <!-- Email hero -->
+          <div style="background: #fe223b; padding: 24px 32px;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 8px;">ESSA SEMANA NA TRIBO.</p>
+            <p style="font-family: var(--font-accent); font-size: 13px; color: rgba(224,208,198,0.7);">Novidades, insights e conversas que desenrolam.</p>
+          </div>
+          <!-- Body -->
+          <div style="background: #fff; padding: 28px 32px;">
+            <p style="font-family: var(--font-body); font-size: 13px; font-weight: 300; color: rgba(0,0,0,0.5); margin-bottom: 20px;">Olá, [nome],</p>
+            <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 28px;">
+              <div style="display: flex; gap: 12px;">
+                <div style="width: 4px; height: 44px; background: #fe223b; border-radius: 2px; flex-shrink: 0; margin-top: 2px;"></div>
+                <div>
+                  <div style="width: 80%; height: 7px; background: rgba(0,0,0,0.4); border-radius: 2px; margin-bottom: 5px;"></div>
+                  <div style="width: 70%; height: 5px; background: rgba(0,0,0,0.15); border-radius: 2px; margin-bottom: 4px;"></div>
+                  <div style="width: 60%; height: 5px; background: rgba(0,0,0,0.15); border-radius: 2px;"></div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px;">
+                <div style="width: 4px; height: 44px; background: #491684; border-radius: 2px; flex-shrink: 0; margin-top: 2px;"></div>
+                <div>
+                  <div style="width: 75%; height: 7px; background: rgba(0,0,0,0.4); border-radius: 2px; margin-bottom: 5px;"></div>
+                  <div style="width: 65%; height: 5px; background: rgba(0,0,0,0.15); border-radius: 2px; margin-bottom: 4px;"></div>
+                  <div style="width: 55%; height: 5px; background: rgba(0,0,0,0.15); border-radius: 2px;"></div>
+                </div>
+              </div>
+            </div>
+            <div style="text-align: center;">
+              <div style="display: inline-block; padding: 12px 28px; background: #491684; border-radius: 999px;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 12px; color: #f9f98a; text-transform: uppercase;">Ler completo</span>
+              </div>
+            </div>
+          </div>
+          <!-- Footer -->
+          <div style="background: #e0d0c6; padding: 14px 32px; display: flex; justify-content: space-between; align-items: center;">
+            <p style="font-family: var(--font-body); font-size: 9px; color: rgba(0,0,0,0.4);">tuza.com · #ENROLAQUEDESENROLA</p>
+            <p style="font-family: var(--font-body); font-size: 9px; color: rgba(0,0,0,0.3);">Descadastrar</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Banners right column -->
+      <div style="display: flex; flex-direction: column; gap: 24px;">
+        <!-- Banner 300x250 -->
+        <div>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.4); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 20px;">Banner Digital · 300×250</p>
+          <div style="border-radius: 14px; overflow: hidden; aspect-ratio: 6/5; background: #000; position: relative; border: 1px solid rgba(0,0,0,0.12);">
+            <div style="position: absolute; inset: 0; background: linear-gradient(140deg, #0a0604 0%, #1a0e08 50%, #100c06 100%);"></div>
+            <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.5);"></div>
+            <div style="position: absolute; right: -20px; top: -10px; line-height: 0.85; overflow: hidden; pointer-events: none;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 160px; color: rgba(254,34,59,0.15); text-transform: uppercase;">tu</span>
+            </div>
+            <!-- Sticks -->
+            <div style="position: absolute; bottom: 48px; right: 20px; width: 60px; height: 7px; background: #f9f98a; border-radius: 999px; transform: rotate(-11deg);"></div>
+            <div style="position: absolute; bottom: 62px; right: 30px; width: 40px; height: 5px; background: #fe223b; border-radius: 999px; transform: rotate(-11deg);"></div>
+            <div style="position: absolute; inset: 0; padding: 20px; z-index: 2; display: flex; flex-direction: column; justify-content: flex-end;">
+              <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 12px; margin-bottom: 10px; width: fit-content;" />
+              <p style="font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 14px;">ENROLE UMA NOVA IDEIA.</p>
+              <div style="display: inline-block; padding: 8px 18px; background: #f9f98a; border-radius: 999px; width: fit-content;">
+                <span style="font-family: var(--font-display); font-weight: 700; font-size: 11px; color: #491684; text-transform: uppercase;">Saiba mais</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Logo variations -->
+        <div>
+          <p style="font-family: var(--font-body); font-size: 11px; color: rgba(0,0,0,0.4); letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 20px;">Wordmark · 6 cores</p>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+            <div style="background: #000; border-radius: 10px; padding: 12px; display: flex; align-items: center; justify-content: center;"><img src="assets/logos/tuza-wordmark-nude.png" alt="" style="height: 16px;" /></div>
+            <div style="background: #491684; border-radius: 10px; padding: 12px; display: flex; align-items: center; justify-content: center;"><img src="assets/logos/tuza-wordmark-yellow.png" alt="" style="height: 16px;" /></div>
+            <div style="background: #fe223b; border-radius: 10px; padding: 12px; display: flex; align-items: center; justify-content: center;"><img src="assets/logos/tuza-wordmark-nude.png" alt="" style="height: 16px;" /></div>
+            <div style="background: #e0d0c6; border-radius: 10px; padding: 12px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(0,0,0,0.1);"><img src="assets/logos/tuza-wordmark-black.png" alt="" style="height: 16px;" /></div>
+            <div style="background: #006f55; border-radius: 10px; padding: 12px; display: flex; align-items: center; justify-content: center;"><img src="assets/logos/tuza-wordmark-nude.png" alt="" style="height: 16px;" /></div>
+            <div style="background: #f9f98a; border-radius: 10px; padding: 12px; display: flex; align-items: center; justify-content: center;"><img src="assets/logos/tuza-wordmark-purple.png" alt="" style="height: 16px;" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 06 IMAGENS EDITORIAIS ══ -->
+<section id="imagens" style="background: #000; padding: 120px 48px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <div style="display: flex; align-items: center; gap: 18px; margin-bottom: 56px;">
+      <span style="font-family: var(--font-body); font-size: 12px; font-weight: 700; color: #fe223b; letter-spacing: 0.1em;">06</span>
+      <div style="flex: 1; height: 1px; background: rgba(224,208,198,0.1);"></div>
+      <span style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.3); letter-spacing: 0.25em; text-transform: uppercase;">Imagens Editoriais · Magnific</span>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 48px; align-items: end;">
+      <div>
+        <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 56px; color: #e0d0c6; text-transform: uppercase; line-height: 0.93; margin-bottom: 4px;">10 IMAGENS</h2>
+        <p style="font-family: var(--font-body); font-size: 16px; color: rgba(224,208,198,0.4);">direção editorial.</p>
+      </div>
+      <p style="font-family: var(--font-accent); font-size: 15px; color: rgba(224,208,198,0.45); line-height: 1.65;">Pessoas reunidas em ambientes abertos, luz natural, momentos autênticos. Tom de anúncio premiado — cálido, espontâneo, com vida. Sem mascote.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+
+      <!-- Imagem 01: Fogueira -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 50% 55% at 38% 65%, rgba(255,130,10,0.95) 0%, rgba(180,60,0,0.5) 45%, transparent 70%), linear-gradient(180deg, #070200 0%, #1a0800 40%, #4a1500 70%, #a03000 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.65) 0%, transparent 55%); z-index: 1;"></div>
+          <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 0; opacity: 0.15;">
+            <svg width="120" height="120" viewBox="0 0 120 120" fill="none"><circle cx="60" cy="40" r="20" fill="#ffa040"/><ellipse cx="40" cy="70" rx="18" ry="16" fill="#ffa040"/><ellipse cx="80" cy="70" rx="18" ry="16" fill="#ffa040"/><ellipse cx="60" cy="80" rx="18" ry="16" fill="#ffa040"/><ellipse cx="25" cy="60" rx="16" ry="14" fill="#ffa040"/><ellipse cx="95" cy="60" rx="16" ry="14" fill="#ffa040"/></svg>
+          </div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">01 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">50mm · f/2 · golden hour</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">FOGUEIRA.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Fogueira</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Golden hour</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">6 pessoas</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Award-winning commercial photography. 6 friends gathered around a fire pit at golden hour, outdoor backyard Brazil. Warm amber light, genuine laughter, lifestyle ad tone. 50mm f/2, shallow DOF, film grain.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 02: Rooftop noite -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 100% 30% at 50% 100%, rgba(80,40,160,0.8) 0%, transparent 60%), linear-gradient(180deg, #020108 0%, #06031a 40%, #0e0830 70%, #1a1050 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, transparent 50%); z-index: 1;"></div>
+          <div style="position: absolute; top: 30%; left: 50%; transform: translate(-50%,-50%); opacity: 0.08; z-index: 0;">
+            <svg width="200" height="60" viewBox="0 0 200 60"><rect x="0" y="0" width="20" height="60" rx="4" fill="#e0d0c6"/><rect x="30" y="10" width="20" height="50" rx="4" fill="#e0d0c6"/><rect x="60" y="5" width="20" height="55" rx="4" fill="#e0d0c6"/><rect x="90" y="0" width="20" height="60" rx="4" fill="#e0d0c6"/><rect x="120" y="15" width="20" height="45" rx="4" fill="#e0d0c6"/><rect x="150" y="8" width="20" height="52" rx="4" fill="#e0d0c6"/><rect x="180" y="3" width="20" height="57" rx="4" fill="#e0d0c6"/></svg>
+          </div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">02 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">35mm · f/2 · blue hour</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">ROOFTOP.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Blue hour</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Cidade</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">8 pessoas</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Editorial lifestyle photo. 8 friends on a rooftop at blue hour, São Paulo city lights bokeh background. Candid conversation, warm string lights above, cinematic 35mm f/2, cool-blue urban tone.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 03: Praia amanhecer -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 70% 60% at 75% 25%, rgba(255,160,80,0.9) 0%, rgba(200,100,40,0.4) 50%, transparent 70%), linear-gradient(180deg, #060404 0%, #1a0a06 30%, #4a2010 60%, #c07040 80%, #e0a870 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.6) 0%, transparent 45%); z-index: 1;"></div>
+          <div style="position: absolute; bottom: 25%; left: 0; right: 0; height: 2px; background: rgba(224,208,198,0.08); z-index: 0;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">03 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">85mm · f/1.8 · dawn</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">PRAIA.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Amanhecer</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Praia</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">4 pessoas</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Award-winning lifestyle photography. 4 people arriving at the beach at dawn, warm coral sunrise light, feet on sand, joyful anticipation. 85mm f/1.8, natural light, Brazil coast editorial commercial tone.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 04: Mesa jardim -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 80% 60% at 60% 20%, rgba(240,210,60,0.7) 0%, rgba(180,200,40,0.4) 50%, transparent 70%), linear-gradient(180deg, #040600 0%, #0c1604 30%, #2a3808 60%, #708020 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.6) 0%, transparent 45%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">04 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">50mm · f/2 · midday</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">MESA NO JARDIM.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Almoço</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Jardim</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">10 pessoas</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Commercial editorial photo. 10 friends around a long outdoor table for lunch, garden setting, dappled sunlight through trees. Abundant food, wine, genuine laughter. 50mm f/2, warm bright tones, Brazil lifestyle ad.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 05: Parque aberto -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 100% 40% at 50% 0%, rgba(140,210,255,0.5) 0%, transparent 50%), linear-gradient(180deg, #040a0e 0%, #0a1c18 40%, #124a28 65%, #286040 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.6) 0%, transparent 45%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">05 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">24mm · f/4 · open sky</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">PARQUE.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Gramado</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Céu aberto</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Grupo grande</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Wide editorial lifestyle. Large group lying and sitting on lush green grass in an open park, blue sky above, carefree mood. Wide shot 24mm f/4, vibrant greens, natural daylight, high energy Brazil outdoor life.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 06: Corredor dourado -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 20% 90% at 62% 50%, rgba(255,215,30,1.0) 0%, rgba(220,140,0,0.55) 30%, rgba(160,80,0,0.25) 60%, transparent 80%), linear-gradient(135deg, #050200 0%, #1a0c00 40%, #3a1e00 70%, #7a4000 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.65) 0%, transparent 45%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">06 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">85mm · f/1.4 · backlit</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">CORREDOR DOURADO.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Contraluz</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Caminhada</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Silhueta</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Cinematic editorial. 5 friends walking down a tree-lined avenue, intense golden backlight creating silhouettes. Lens flare, shallow depth, trees framing. 85mm f/1.4, award-winning outdoor advertising style.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 07: Varanda e brisa -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(180,140,60,0.5) 0%, transparent 60%), radial-gradient(ellipse 30% 40% at 80% 35%, rgba(220,160,60,0.3) 0%, transparent 50%), linear-gradient(180deg, #040406 0%, #0c0c18 40%, #181620 70%, #201a18 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.65) 0%, transparent 45%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">07 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">85mm · f/2 · night</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">VARANDA E BRISA.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Noite</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Varanda alta</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">2 pessoas</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Intimate editorial photo. Two friends on a high open terrace at night, city lights bokeh background, warm ambient from inside. Deep conversation, relaxed posture. 85mm f/2, warm night tone, cinematic grain.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 08: Campo verde -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 80% 50% at 60% 90%, rgba(160,220,30,0.5) 0%, transparent 60%), radial-gradient(ellipse 60% 70% at 85% 15%, rgba(240,190,30,0.8) 0%, transparent 55%), linear-gradient(180deg, #030600 0%, #0a1804 30%, #204810 60%, #7ab020 90%, #c8d040 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.65) 0%, transparent 45%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">08 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">35mm · f/4 · sunset</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">CAMPO VERDE.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Campo</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Pôr do sol</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Vista ampla</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Wide editorial commercial. Group seated on lush green hillside at sunset, valley and mountains behind. Picnic mood, golden light raking across grass, vibrant greens. 35mm f/4, Brazil interior, award ad style.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 09: Festival ao ar livre -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 60% 70% at 15% 60%, rgba(254,34,59,0.8) 0%, transparent 55%), radial-gradient(ellipse 60% 60% at 85% 40%, rgba(73,22,132,0.8) 0%, transparent 55%), linear-gradient(135deg, #080004 0%, #1a0008 40%, #200014 70%, #180020 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.65) 0%, transparent 45%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">09 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">24mm · f/2.8 · dusk</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">FESTIVAL.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Festival</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Energia</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Multidão</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">High-energy commercial editorial. Crowd dancing and celebrating at an outdoor festival at dusk. Red and purple stage lights, raised arms, joy and freedom. 24mm f/2.8, motion blur on crowd, cinematic energy.</p>
+        </div>
+      </div>
+
+      <!-- Imagem 10: Brasa e conversa -->
+      <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(224,208,198,0.08);">
+        <div style="aspect-ratio: 16/9; position: relative; overflow: hidden; background: radial-gradient(ellipse 40% 45% at 38% 60%, rgba(240,100,10,0.95) 0%, rgba(180,40,0,0.5) 35%, transparent 65%), radial-gradient(ellipse 18% 22% at 58% 55%, rgba(255,190,40,0.8) 0%, transparent 40%), linear-gradient(180deg, #030100 0%, #0e0400 40%, #240800 70%, #5a1400 100%);">
+          <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,0.65) 0%, transparent 50%); z-index: 1;"></div>
+          <p style="position: absolute; top: 18px; left: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); letter-spacing: 0.2em; z-index: 2;">10 / 10</p>
+          <p style="position: absolute; top: 18px; right: 22px; font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.35); z-index: 2;">50mm · f/1.8 · embers</p>
+          <div style="position: absolute; bottom: 20px; left: 22px; z-index: 2;">
+            <p style="font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 0.93; color: #e0d0c6; text-transform: uppercase; margin-bottom: 10px;">BRASA E CONVERSA.</p>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Brasas</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Noite</span>
+              <span style="font-family: var(--font-body); font-size: 9px; padding: 3px 10px; border: 1px solid rgba(224,208,198,0.3); border-radius: 999px; color: rgba(224,208,198,0.6);">Círculo íntimo</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: rgba(255,255,255,0.04); padding: 14px 20px; border-top: 1px solid rgba(224,208,198,0.07);">
+          <p style="font-family: var(--font-body); font-size: 10px; color: rgba(224,208,198,0.4); line-height: 1.7;">Late-night intimate editorial. Small circle of friends around dying embers, deep conversation, faces lit only by warm orange glow. 50mm f/1.8, extreme warmth, no ambient light, cinematic film grain. Award-winning ad feel.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer style="background: #000; padding: 64px 48px; border-top: 1px solid rgba(224,208,198,0.1);">
+  <div style="max-width: 1280px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+    <div>
+      <img src="assets/logos/tuza-wordmark-nude.png" alt="tuza." style="height: 24px; margin-bottom: 10px; display: block;" />
+      <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.3); letter-spacing: 0.15em; text-transform: uppercase;">Sistema Visual · V1 · 2026</p>
+    </div>
+    <div style="display: flex; gap: 20px; align-items: center;">
+      <img src="assets/stickers/sticker-seal-enrola-green.svg" alt="" style="width: 56px; opacity: 0.7;" />
+      <img src="assets/stickers/sticker-starburst-purple-tz.svg" alt="" style="width: 48px; opacity: 0.7;" />
+    </div>
+    <p style="font-family: var(--font-body); font-size: 12px; color: rgba(224,208,198,0.2); letter-spacing: 0.15em; text-transform: uppercase;">#ENROLAQUEDESENROLA</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

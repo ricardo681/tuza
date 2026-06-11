@@ -1,0 +1,26 @@
+/* TUZA typography tokens.
+   Display: Prohibition Regular → substituted with "Big Shoulders" (see fonts.css)
+   Body:    Helvetica LT Pro Roman → system Helvetica/Arial
+   Accent:  Poppins (rounded subheads, deck chrome, web hero) */
+:root {
+  --font-display: "Big Shoulders Display", "Arial Narrow", sans-serif; /* @kind font */
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-accent: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* display type is ALWAYS uppercase, tight leading, slight tracking */
+  --display-weight: 700;
+  --display-leading: 0.96;
+  --display-tracking: 0.01em;
+
+  /* scale (desktop 1440 reference) */
+  --text-hero: 88px;        /* page hero headlines */
+  --text-h1: 64px;          /* section titles */
+  --text-h2: 40px;          /* sub-section titles */
+  --text-h3: 26px;          /* card titles */
+  --text-label: 18px;       /* chip / pill labels (display font) */
+  --text-body: 16px;
+  --text-body-sm: 14px;
+  --text-caption: 12px;
+
+  --body-leading: 1.55;
+}

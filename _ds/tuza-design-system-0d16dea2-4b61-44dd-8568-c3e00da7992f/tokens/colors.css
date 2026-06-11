@@ -1,0 +1,38 @@
+/* TUZA color tokens.
+   Base palette sampled from official logo exports + PPT swatch page. */
+:root {
+  /* base palette */
+  --tuza-black: #000000;
+  --tuza-ink: #00001f;          /* near-black navy used in the wave-flag asset */
+  --tuza-nude: #e0d0c6;         /* signature greige — default light surface */
+  --tuza-red: #fe223b;
+  --tuza-purple: #491684;
+  --tuza-yellow: #f9f98a;
+  --tuza-green: #006f55;
+  --tuza-white: #ffffff;
+  --tuza-offwhite: #f2f0ee;     /* light card surface on nude sections */
+
+  /* tints / functional shades */
+  --tuza-nude-soft: #ece2db;    /* hairlines & soft fills on nude */
+  --tuza-black-soft: #1a1a1a;   /* raised surface on black */
+  --tuza-input-bg: #15191e;     /* dark form fields */
+  --tuza-input-border: #2c333b;
+
+  /* semantic aliases */
+  --surface-page-dark: var(--tuza-black);
+  --surface-page-light: var(--tuza-nude);
+  --surface-card-light: var(--tuza-offwhite);
+  --surface-card-nude: var(--tuza-nude);
+  --surface-panel-accent: var(--tuza-purple);
+
+  --text-on-dark: var(--tuza-nude);
+  --text-on-light: var(--tuza-black);
+  --text-accent: var(--tuza-red);
+  --text-link: var(--tuza-yellow);
+
+  --action-primary-bg: var(--tuza-purple);
+  --action-primary-fg: var(--tuza-yellow);
+
+  --border-hairline-dark: rgba(224, 208, 198, 0.25);
+  --border-hairline-light: rgba(0, 0, 0, 0.55);
+}

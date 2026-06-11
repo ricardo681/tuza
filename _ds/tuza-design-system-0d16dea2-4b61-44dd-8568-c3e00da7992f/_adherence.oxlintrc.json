@@ -1,0 +1,271 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/core/**",
+              "ui_kits/website/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Big Shoulders Display|Poppins))/i]",
+        "message": "Font not provided by the design system. Available: Big Shoulders Display, Poppins."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|children|style|onClick|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, children, style, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|light)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'light'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|radius|padding|children|style|key|ref|className|style|children)$/]",
+        "message": "<Card> doesn't accept that prop. Declared props: variant, radius, padding, children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:outline|offwhite|nude|dark|purple)$/]",
+        "message": "<Card> variant must be one of 'outline' | 'offwhite' | 'nude' | 'dark' | 'purple'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute[name.name='radius'] > Literal[value!=/^(?:md|lg)$/]",
+        "message": "<Card> radius must be one of 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Input'] > JSXAttribute > JSXIdentifier[name!=/^(?:multiline|placeholder|value|onChange|style|type|key|ref|className|style|children)$/]",
+        "message": "<Input> doesn't accept that prop. Declared props: multiline, placeholder, value, onChange, style, type."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|height|base|style|key|ref|className|style|children)$/]",
+        "message": "<Logo> doesn't accept that prop. Declared props: color, height, base, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:nude|black|red|purple|yellow|green)$/]",
+        "message": "<Logo> color must be one of 'nude' | 'black' | 'red' | 'purple' | 'yellow' | 'green'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PillButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|size|children|style|onClick|key|ref|className|style|children)$/]",
+        "message": "<PillButton> doesn't accept that prop. Declared props: color, size, children, style, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PillButton'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:yellow|red|green|black|nude|purple)$/]",
+        "message": "<PillButton> color must be one of 'yellow' | 'red' | 'green' | 'black' | 'nude' | 'purple'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PillButton'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg)$/]",
+        "message": "<PillButton> size must be one of 'sm' | 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SectionTitle'] > JSXAttribute > JSXIdentifier[name!=/^(?:eyebrow|eyebrowColor|size|color|align|children|style|key|ref|className|style|children)$/]",
+        "message": "<SectionTitle> doesn't accept that prop. Declared props: eyebrow, eyebrowColor, size, color, align, children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SectionTitle'] > JSXAttribute[name.name='align'] > Literal[value!=/^(?:left|center)$/]",
+        "message": "<SectionTitle> align must be one of 'left' | 'center'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TList'] > JSXAttribute > JSXIdentifier[name!=/^(?:items|color|gap|style|key|ref|className|style|children)$/]",
+        "message": "<TList> doesn't accept that prop. Declared props: items, color, gap, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TuzaMark'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|color|style|key|ref|className|style|children)$/]",
+        "message": "<TuzaMark> doesn't accept that prop. Declared props: size, color, style."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Button": {
+        "replaces": []
+      },
+      "Card": {
+        "replaces": []
+      },
+      "Input": {
+        "replaces": []
+      },
+      "Logo": {
+        "replaces": []
+      },
+      "PillButton": {
+        "replaces": []
+      },
+      "SectionTitle": {
+        "replaces": []
+      },
+      "TList": {
+        "replaces": []
+      },
+      "TuzaMark": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--action-primary-bg",
+      "--action-primary-fg",
+      "--body-leading",
+      "--border-hairline-dark",
+      "--border-hairline-light",
+      "--border-outline",
+      "--display-leading",
+      "--display-tracking",
+      "--display-weight",
+      "--duration-base",
+      "--duration-fast",
+      "--ease-out",
+      "--font-accent",
+      "--font-body",
+      "--font-display",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-pill",
+      "--radius-sm",
+      "--space-1",
+      "--space-10",
+      "--space-2",
+      "--space-3",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-7",
+      "--space-8",
+      "--space-9",
+      "--surface-card-light",
+      "--surface-card-nude",
+      "--surface-page-dark",
+      "--surface-page-light",
+      "--surface-panel-accent",
+      "--text-accent",
+      "--text-body",
+      "--text-body-sm",
+      "--text-caption",
+      "--text-h1",
+      "--text-h2",
+      "--text-h3",
+      "--text-hero",
+      "--text-label",
+      "--text-link",
+      "--text-on-dark",
+      "--text-on-light",
+      "--tuza-black",
+      "--tuza-black-soft",
+      "--tuza-green",
+      "--tuza-ink",
+      "--tuza-input-bg",
+      "--tuza-input-border",
+      "--tuza-nude",
+      "--tuza-nude-soft",
+      "--tuza-offwhite",
+      "--tuza-purple",
+      "--tuza-red",
+      "--tuza-white",
+      "--tuza-yellow"
+    ],
+    "tokenKinds": {
+      "--tuza-black": "color",
+      "--tuza-ink": "color",
+      "--tuza-nude": "color",
+      "--tuza-red": "color",
+      "--tuza-purple": "color",
+      "--tuza-yellow": "color",
+      "--tuza-green": "color",
+      "--tuza-white": "color",
+      "--tuza-offwhite": "color",
+      "--tuza-nude-soft": "color",
+      "--tuza-black-soft": "color",
+      "--tuza-input-bg": "color",
+      "--tuza-input-border": "color",
+      "--surface-page-dark": "color",
+      "--surface-page-light": "color",
+      "--surface-card-light": "color",
+      "--surface-card-nude": "color",
+      "--surface-panel-accent": "color",
+      "--text-on-dark": "font",
+      "--text-on-light": "font",
+      "--text-accent": "font",
+      "--text-link": "font",
+      "--action-primary-bg": "color",
+      "--action-primary-fg": "color",
+      "--border-hairline-dark": "color",
+      "--border-hairline-light": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--font-accent": "font",
+      "--display-weight": "font",
+      "--display-leading": "font",
+      "--display-tracking": "font",
+      "--text-hero": "font",
+      "--text-h1": "font",
+      "--text-h2": "font",
+      "--text-h3": "font",
+      "--text-label": "font",
+      "--text-body": "font",
+      "--text-body-sm": "font",
+      "--text-caption": "font",
+      "--body-leading": "font",
+      "--space-1": "spacing",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-7": "spacing",
+      "--space-8": "spacing",
+      "--space-9": "spacing",
+      "--space-10": "spacing",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-pill": "radius",
+      "--border-outline": "other",
+      "--ease-out": "other",
+      "--duration-fast": "other",
+      "--duration-base": "other"
+    },
+    "fontFamilies": [
+      "Big Shoulders Display",
+      "Poppins"
+    ]
+  }
+}

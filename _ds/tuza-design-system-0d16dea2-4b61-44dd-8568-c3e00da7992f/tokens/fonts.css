@@ -1,0 +1,12 @@
+/* TUZA webfonts.
+   Originals: Prohibition Regular (Fort Foundry) for display titles,
+   Helvetica LT Pro Roman for body text, Poppins for rounded accents.
+   Prohibition and Helvetica LT Pro are commercial fonts not included in the
+   brand package — substituted below with the closest Google Fonts matches:
+   - Prohibition  → "Big Shoulders Display" (condensed, angular cuts) — FLAGGED substitution
+   - Helvetica LT Pro Roman → system Helvetica / Arial stack (no webfont needed)
+   - Poppins → Poppins (exact, on Google Fonts)
+   If you obtain the real .otf/.woff2 files, drop them in tokens/fonts/ and
+   replace these imports with @font-face rules. */
+
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap");
